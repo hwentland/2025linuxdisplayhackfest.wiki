@@ -1,6 +1,6 @@
 ## Possible Attendees
 
-Name                           | Topics of interest       | Arrival Date/Time (or remote) | Departure Date/Time (or remote) | Vegetarian/Vegan ?
--------------------------------|--------------------------|-------------------------------|---------------------------------|------------------
-Harry Wentland                 | TBD                      | Local (in-person)             | Local (in-person)               | N/A
-Leo Li                         | TBD                      | Local (in-person)             | Local (in-person)               | N/A
+Name              | Affiliation        | Topics of interest       | Arrival Date/Time (or remote) | Departure Date/Time (or remote) | Vegetarian/Vegan ?
+------------------|--------------------|--------------------------|-------------------------------|---------------------------------|------------------
+Harry Wentland    | AMD                | TBD                      | Local (in-person)             | Local (in-person)               | N/A
+Leo Li            | AMD                | TBD                      | Local (in-person)             | Local (in-person)               | N/A
