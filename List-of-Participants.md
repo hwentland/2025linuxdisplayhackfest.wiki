@@ -4,3 +4,4 @@ Name              | Affiliation        | Topics of interest       | Arrival Date
 ------------------|--------------------|--------------------------|-------------------------------|---------------------------------|------------------
 Harry Wentland    | AMD                | TBD                      | Local (in-person)             | Local (in-person)               | N/A
 Leo Li            | AMD                | TBD                      | Local (in-person)             | Local (in-person)               | N/A
+Simon Ser         | _None_             | TBD                      | Remote                        | Remote                          | N/A
