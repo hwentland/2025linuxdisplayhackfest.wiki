@@ -1,9 +1,10 @@
 ## Possible Attendees
 
-Name              | Affiliation        | Topics of interest       | Arrival Date/Time (or remote) | Departure Date/Time (or remote) | Vegetarian/Vegan ?
-------------------|--------------------|--------------------------|-------------------------------|---------------------------------|------------------
-Harry Wentland    | AMD                | TBD                      | Local (in-person)             | Local (in-person)               | N/A
-Leo Li            | AMD                | TBD                      | Local (in-person)             | Local (in-person)               | N/A
-Simon Ser         | _None_             | TBD                      | Remote                        | Remote                          | N/A
-Uday Kiran        | AMD                | TBD                      | Remote                        | Remote                          | N/A
-Sebastian Wick    | Red Hat            | TBD                      | TBD                           | TBD                             | N/A
+Name                | Affiliation        | Topics of interest       | Arrival Date/Time (or remote) | Departure Date/Time (or remote) | Vegetarian/Vegan ?
+--------------------|--------------------|--------------------------|-------------------------------|---------------------------------|------------------
+Harry Wentland      | AMD                | TBD                      | Local (in-person)             | Local (in-person)               | N/A
+Leo Li              | AMD                | TBD                      | Local (in-person)             | Local (in-person)               | N/A
+Simon Ser           | _None_             | TBD                      | Remote                        | Remote                          | N/A
+Uday Kiran          | AMD                | TBD                      | Remote                        | Remote                          | N/A
+Sebastian Wick      | Red Hat            | TBD                      | TBD                           | TBD                             | N/A
+Victoria Brekenfeld | System76           | TBD                      | Local (in-person)             | Local (in-person)               | N/A
