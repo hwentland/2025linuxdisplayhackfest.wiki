@@ -8,3 +8,5 @@ Simon Ser           | _None_             | TBD                      | Remote    
 Uday Kiran          | AMD                | TBD                      | Remote                        | Remote                          | N/A
 Sebastian Wick      | Red Hat            | TBD                      | TBD                           | TBD                             | N/A
 Victoria Brekenfeld | System76           | TBD                      | Local (in-person)             | Local (in-person)               | N/A
+Melissa Wen         | Igalia             | TBD                      | TBD (in-person)               | TBD (in-person)                 | N/A
+
