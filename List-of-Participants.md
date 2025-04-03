@@ -12,4 +12,4 @@ Melissa Wen         | Igalia             | TBD                      | TBD (in-pe
 Uma Shankar         | Intel              | TBD                      | Remote                        | Remote                          | N/A
 Chaitanya Borah     | Intel              | TBD                      | Remote                        | Remote                          | N/A
 Naveen Kumar        | Intel              | TBD                      | Remote                        | Remote                          | N/A
-
+Pekka Paalanen      | Collabora          | stimuli management       | Remote                        | Remote                          | -
