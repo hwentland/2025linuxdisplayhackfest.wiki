@@ -9,4 +9,7 @@ Uday Kiran          | AMD                | TBD                      | Remote    
 Sebastian Wick      | Red Hat            | TBD                      | TBD                           | TBD                             | N/A
 Victoria Brekenfeld | System76           | TBD                      | Local (in-person)             | Local (in-person)               | N/A
 Melissa Wen         | Igalia             | TBD                      | TBD (in-person)               | TBD (in-person)                 | N/A
+Uma Shankar         | Intel              | TBD                      | Remote                        | Remote                          | N/A
+Chaitanya Borah     | Intel              | TBD                      | Remote                        | Remote                          | N/A
+Naveen Kumar        | Intel              | TBD                      | Remote                        | Remote                          | N/A
 
