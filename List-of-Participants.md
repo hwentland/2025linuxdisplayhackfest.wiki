@@ -4,6 +4,7 @@ Name                | Affiliation        | Topics of interest       | Arrival Da
 --------------------|--------------------|--------------------------|-------------------------------|---------------------------------|------------------
 Harry Wentland      | AMD                | TBD                      | Local (in-person)             | Local (in-person)               | N/A
 Leo Li              | AMD                | TBD                      | Local (in-person)             | Local (in-person)               | N/A
+Alex Hung           | AMD                | TBD                      | Local (in-person)             | Local (in-person)               | N/A
 Simon Ser           | _None_             | TBD                      | Remote                        | Remote                          | N/A
 Uday Kiran          | AMD                | TBD                      | Remote                        | Remote                          | N/A
 Sebastian Wick      | Red Hat            | TBD                      | TBD                           | TBD                             | N/A
