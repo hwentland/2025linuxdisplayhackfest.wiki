@@ -15,3 +15,4 @@ Chaitanya Borah     | Intel              | TBD                      | Remote    
 Naveen Kumar        | Intel              | TBD                      | Remote                        | Remote                          | N/A
 Pekka Paalanen      | Collabora          | stimuli management       | Remote                        | Remote                          | -
 Xaver Hugl          | Tech Paladin       | mostly KMS APIs          | TBD (in-person)               | TBD (in-person)                 | no
+David Turner        | Raspberry Pi       | KMS, offload, HDR        | Remote                        | Remote                          | N/A
