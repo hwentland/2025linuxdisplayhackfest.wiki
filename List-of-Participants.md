@@ -17,3 +17,4 @@ Pekka Paalanen      | Collabora          | stimuli management       | Remote    
 Xaver Hugl          | Tech Paladin       | mostly KMS APIs          | TBD (in-person)               | TBD (in-person)                 | no
 David Turner        | Raspberry Pi       | KMS, offload, HDR        | Remote                        | Remote                          | N/A
 Rodrigo Siqueira    | Igalia             | TBD                      | TBD (in-person)               | TBD (in-person)                 | N/A
+Louis Chauvet       | Bootlin            | TBD                      | TBD (in-person)               | TBD (in-person)                 | N/A
