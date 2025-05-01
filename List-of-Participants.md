@@ -20,3 +20,4 @@ Rodrigo Siqueira    | Igalia             | TBD                      | TBD (in-pe
 Louis Chauvet       | Bootlin            | TBD                      | TBD (in-person)               | TBD (in-person)                 | N/A
 Shashank Sharma     | AMD                | KMS, HDR, Composition    | Remote                        | Remote                          | N/A
 Michel Dänzer       | Red Hat            | KMS, HDR, Wayland, VRR   | Sun, Jul 6                    | Sat Jul 12                      | no
+Liviu Dudau         | Arm Ltd            | KMS, HDR                 | Remote                        | Remote                          | N/A
