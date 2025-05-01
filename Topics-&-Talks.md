@@ -3,7 +3,20 @@ Please add topics of interest for the Hackfest
 [2024 Hackfest Topics](https://github.com/melissawen/2024linuxdisplayhackfest/wiki/Topics-&-Talks)
 
 # KMS
+
+## Real-Time Scheduling Challenges
 - figure out when the compositor has to commit to hit the deadline for a pageflip (Xaver)
 - discuss pageflip timeouts (Xaver)
-- better feedback of async page flip failures (Melissa)
-- CI, DRM CI, IGT & more generic IGT KMS tests (Melissa)
+
+## Better Commit Failure Feedback
+- Continuation of [discussions in the Display/KMS Meeting at XDC 2024](https://melissawen.github.io/blog/2024/11/19/summary-display-kms-meeting-xdc2024#towards-better-commit-failure-feedback)
+- **Problem description**: Compositors currently face challenges in collecting detailed information from the kernel about commit failures. This lack of granular data hinders their ability to understand and address the root causes of these failures.
+
+### Async page flip failures (Melissa)
+- How to deal with the diversity of reasons for a async page flip being rejected by drivers according to HW limitations.
+- Proper and generic way to validate async page flip caps.
+- Link: https://gitlab.freedesktop.org/drm/i915/kernel/-/issues/13834
+- Link: https://lore.kernel.org/igt-dev/20250415200529.31722-1-mwen@igalia.com/
+
+## CI, DRM CI, IGT
+- more generic IGT KMS tests (Melissa)
