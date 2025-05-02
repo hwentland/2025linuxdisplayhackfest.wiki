@@ -22,6 +22,10 @@ Please add topics of interest for the Hackfest
 - more generic IGT KMS tests (Melissa)
 - VKMS status (configfs should be merged before the hackfest) (Louis)
 
+## Paper cuts
+- how can we associate backlights with a connector (sean)
+- introduce dp-aux transactions to serialize traffic on the aux channels (ie: fw update interfering with link training) (sean)
+
 # Color management and HDR
 
 ## Experiences?
