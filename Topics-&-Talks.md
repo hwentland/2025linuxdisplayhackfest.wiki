@@ -20,6 +20,7 @@ Please add topics of interest for the Hackfest
 
 ## CI, DRM CI, IGT
 - more generic IGT KMS tests (Melissa)
+- VKMS status (configfs should be merged before the hackfest) (Louis)
 
 # Color management and HDR
 
