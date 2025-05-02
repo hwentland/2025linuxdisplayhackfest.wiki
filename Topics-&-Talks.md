@@ -20,3 +20,14 @@ Please add topics of interest for the Hackfest
 
 ## CI, DRM CI, IGT
 - more generic IGT KMS tests (Melissa)
+
+# Color management and HDR
+
+## Experiences?
+
+Might be nice to hear people's stories:
+
+- What have you learnt when implementing HDR support?
+- What details surprised you?
+- How have your users reacted?
+- What should we standardise that we haven't already?
