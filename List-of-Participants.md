@@ -8,7 +8,7 @@ Alex Hung           | AMD                | TBD                      | TBD (in-pe
 Simon Ser           | _None_             | TBD                      | Remote                        | Remote                          | N/A
 Uday Kiran          | AMD                | TBD                      | Remote                        | Remote                          | N/A
 Sebastian Wick      | Red Hat            | TBD                      | TBD                           | TBD                             | N/A
-Victoria Brekenfeld | System76           | TBD                      | Local (in-person)             | Local (in-person)               | N/A
+Victoria Brekenfeld | System76           | TBD                      | TBD (in-person)             | TBD (in-person)               | N/A
 Melissa Wen         | Igalia             | Color/HDR, VRR, Testing  | Mon, Jul 7                    | Fri, July 11                    | no
 Uma Shankar         | Intel              | TBD                      | Remote                        | Remote                          | N/A
 Chaitanya Borah     | Intel              | TBD                      | Remote                        | Remote                          | N/A
