@@ -22,3 +22,4 @@ Shashank Sharma     | AMD                | KMS, HDR, Composition    | Remote    
 Michel Dänzer       | Red Hat            | KMS, HDR, Wayland, VRR   | Sun, Jul 6                    | Sat Jul 12                      | no
 Liviu Dudau         | Arm Ltd            | KMS, HDR                 | Remote                        | Remote                          | N/A
 Christopher Cameron | Google             | HDR                      | Remote (probably)             | Remote                          | N/A
+Sean Paul | Google             | All                      | July 8             | July 10                          | N/A
