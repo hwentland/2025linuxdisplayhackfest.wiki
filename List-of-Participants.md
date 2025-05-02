@@ -17,7 +17,7 @@ Pekka Paalanen      | Collabora          | stimuli management       | Remote    
 Xaver Hugl          | Tech Paladin       | mostly KMS APIs          | TBD (in-person)               | TBD (in-person)                 | no
 David Turner        | Raspberry Pi       | KMS, offload, HDR        | Remote                        | Remote                          | N/A
 Rodrigo Siqueira    | Igalia             | TBD                      | TBD (in-person)               | TBD (in-person)                 | N/A
-Louis Chauvet       | Bootlin            | TBD                      | TBD (in-person)               | TBD (in-person)                 | N/A
+Louis Chauvet       | Bootlin            | TBD                      | Sun, Jul 6                    | Sat, Jul 12                     | N/A
 Shashank Sharma     | AMD                | KMS, HDR, Composition    | Remote                        | Remote                          | N/A
 Michel Dänzer       | Red Hat            | KMS, HDR, Wayland, VRR   | Sun, Jul 6                    | Sat Jul 12                      | no
 Liviu Dudau         | Arm Ltd            | KMS, HDR                 | Remote                        | Remote                          | N/A
