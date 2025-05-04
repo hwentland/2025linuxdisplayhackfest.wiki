@@ -23,4 +23,4 @@ Michel Dänzer       | Red Hat            | KMS, HDR, Wayland, VRR   | Sun, Jul 
 Liviu Dudau         | Arm Ltd            | KMS, HDR                 | Remote                        | Remote                          | N/A
 Christopher Cameron | Google             | HDR                      | Remote (probably)             | Remote                          | N/A
 Sean Paul           | Google             | All                      | July 8                        | July 10                         | N/A
-Marti Maria         | LittleCMS          | Color                    | Remote                        | Remote                          / N/A
+Marti Maria         | LittleCMS          | Color                    | Remote                        | Remote                          | N/A
