@@ -9,7 +9,7 @@ Simon Ser           | _None_             | TBD                      | Remote    
 Uday Kiran          | AMD                | TBD                      | Remote                        | Remote                          | N/A
 Sebastian Wick      | Red Hat            | TBD                      | TBD                           | TBD                             | N/A
 Victoria Brekenfeld | System76           | TBD                      | TBD (in-person)             | TBD (in-person)               | N/A
-Melissa Wen         | Igalia             | Color/HDR, VRR, Testing  | Mon, Jul 6                    | Fri, July 11                    | no
+Melissa Wen         | Igalia             | Color/HDR, VRR, Testing  | Sun, Jul 6                    | Fri, July 11                    | no
 Uma Shankar         | Intel              | TBD                      | Remote                        | Remote                          | N/A
 Chaitanya Borah     | Intel              | TBD                      | Remote                        | Remote                          | N/A
 Naveen Kumar        | Intel              | TBD                      | Remote                        | Remote                          | N/A
