@@ -22,8 +22,11 @@ Please add topics of interest for the Hackfest
 - more generic IGT KMS tests (Melissa)
 - VKMS status (configfs should be merged before the hackfest) (Louis)
 
-## Paper cuts
+## Backlight
 - how can we associate backlights with a connector (sean)
+- nits based brightness API
+
+## DP Aux 
 - introduce dp-aux transactions to serialize traffic on the aux channels (ie: fw update interfering with link training) (sean)
 
 # Color management and HDR
@@ -36,3 +39,15 @@ Might be nice to hear people's stories:
 - What details surprised you?
 - How have your users reacted?
 - What should we standardise that we haven't already?
+
+## State of compositors and applications
+
+- What works, what doesn't, what's in progress or planned? (Harry)
+
+## KMS
+
+- Color Pipeline state (Harry)
+- End-to-end integration (Harry)
+- YUV formats (Harry)
+- Post-blend support (Harry)
+- How to handle drivers with diverse color ops? (Harry)
