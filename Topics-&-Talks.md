@@ -43,6 +43,7 @@ Might be nice to hear people's stories:
 ## State of compositors and applications
 
 - What works, what doesn't, what's in progress or planned? (Harry)
+- How are compositors building their pipelines for different scenarios? (Harry)
 
 ## KMS
 
