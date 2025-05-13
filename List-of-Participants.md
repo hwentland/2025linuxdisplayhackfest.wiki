@@ -25,3 +25,4 @@ Christopher Cameron | Google             | HDR                      | Remote (pr
 Sean Paul           | Google             | All                      | July 8                        | July 10                         | N/A
 Marti Maria         | LittleCMS          | Color                    | Remote                        | Remote                          | N/A
 Martin Stransky     | Red Hat            | Firefox/Wayland          | Remote                        | Remote                          | N/A
+Jonas Ådahl         | Red Hat            | TBD                      | Remote                        | Remote                          | N/A
