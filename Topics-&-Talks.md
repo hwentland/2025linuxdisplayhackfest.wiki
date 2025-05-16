@@ -8,6 +8,9 @@ Please add topics of interest for the Hackfest
 - figure out when the compositor has to commit to hit the deadline for a pageflip (Xaver)
 - discuss pageflip timeouts (Xaver)
 
+### VRR for general desktop
+- Can VRR be used to lower refresh rate for additional battery life for general desktop use (web browsing, document editing)? (Leo)
+
 ## Better Commit Failure Feedback
 - Continuation of [discussions in the Display/KMS Meeting at XDC 2024](https://melissawen.github.io/blog/2024/11/19/summary-display-kms-meeting-xdc2024#towards-better-commit-failure-feedback)
 - **Problem description**: Compositors currently face challenges in collecting detailed information from the kernel about commit failures. This lack of granular data hinders their ability to understand and address the root causes of these failures.
