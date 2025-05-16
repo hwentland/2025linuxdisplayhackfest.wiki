@@ -52,3 +52,7 @@ Might be nice to hear people's stories:
 - YUV formats (Harry)
 - Post-blend support (Harry)
 - How to handle drivers with diverse color ops? (Harry)
+
+# Testing
+
+- What frameworks/functionality exists for automated testing in Wayland? Things like open certain apps (at a certain size/position), move mouse cursor and click, simulate key commands, etc. This could be beneficial for automated power tests for representative end-user use-cases. (Leo, Harry)
