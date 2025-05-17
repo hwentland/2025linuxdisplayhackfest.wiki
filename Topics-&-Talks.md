@@ -62,8 +62,5 @@ Might be nice to hear people's stories:
 
 # Wayland
 
-## Multi-GPU and DMA-BUF
-
-How can we improve the kernel and Wayland protocol to better support multi-GPU?
-
-Ref https://lore.kernel.org/dri-devel/20241013133431.1356874-1-contact@emersion.fr/
+- Multi-GPU and DMA-BUF: kernel APIs and Wayland protocol (Simon)
+  Ref https://lore.kernel.org/dri-devel/20241013133431.1356874-1-contact@emersion.fr/
