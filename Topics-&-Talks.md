@@ -59,3 +59,11 @@ Might be nice to hear people's stories:
 # Testing
 
 - What frameworks/functionality exists for automated testing in Wayland? Things like open certain apps (at a certain size/position), move mouse cursor and click, simulate key commands, etc. This could be beneficial for automated power tests for representative end-user use-cases. (Leo, Harry)
+
+# Wayland
+
+## Multi-GPU and DMA-BUF
+
+How can we improve the kernel and Wayland protocol to better support multi-GPU?
+
+Ref https://lore.kernel.org/dri-devel/20241013133431.1356874-1-contact@emersion.fr/
