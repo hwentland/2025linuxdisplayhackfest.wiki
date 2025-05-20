@@ -26,3 +26,4 @@ Sean Paul           | Google             | All                      | July 8    
 Marti Maria         | LittleCMS          | Color                    | Remote                        | Remote                          | N/A
 Martin Stransky     | Red Hat            | Firefox/Wayland          | Remote                        | Remote                          | N/A
 Jonas Ådahl         | Red Hat            | TBD                      | Remote                        | Remote                          | N/A
+Robert Mader        | Collabora          | HDR, Testing, dmabuf     | Remote                        | Remote                          | N/A
