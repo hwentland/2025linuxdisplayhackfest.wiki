@@ -32,6 +32,19 @@ Please add topics of interest for the Hackfest
 ## DP Aux 
 - introduce dp-aux transactions to serialize traffic on the aux channels (ie: fw update interfering with link training) (sean)
 
+## Per-CRTC page-flip event requests (Simon)
+
+Currently user-space can only request page-flip events for all CRTCs included in an atomic commit. This is cumbersome with multi-CRTC commits: when moving a plane from a different CRTC, or when disabling a plane, user-space has no way to opt-out of the page-flip events.
+
+- Page-flip events are invalid for already-disable planes, so user-space needs to add special cases
+- Libraries cannot add planes to the commit without risking causing unexpected page-flip events for the compositor
+
+Ref:
+
+- https://lore.kernel.org/dri-devel/20250501112945.6448-1-contact@emersion.fr/
+- https://github.com/ValveSoftware/gamescope/blob/67fcb3aebae0ae1eb2d1cff60f29e6d9fe1d128f/src/Backends/DRMBackend.cpp#L2897
+- https://gitlab.freedesktop.org/emersion/libliftoff/-/merge_requests/85
+
 # Color management and HDR
 
 ## Experiences?
