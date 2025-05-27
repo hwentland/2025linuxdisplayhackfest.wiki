@@ -7,7 +7,7 @@ Leo Li              | AMD                | TBD                      | Local (in-
 Alex Hung           | AMD                | TBD                      | TBD (in-person)               | TBD (in-person)                 | N/A
 Simon Ser           | _None_             | TBD                      | Remote                        | Remote                          | N/A
 Uday Kiran          | AMD                | TBD                      | Remote                        | Remote                          | N/A
-Sebastian Wick      | Red Hat            | TBD                      | TBD                           | TBD                             | N/A
+Sebastian Wick      | Red Hat            | TBD                      | Sun, Jul 6                    | Sat, Jul 12                    | N/A
 Victoria Brekenfeld | System76           | TBD                      | Mon, Jul 7                    | Fri, Jul 11                     | N/A
 Melissa Wen         | Igalia             | Color/HDR, VRR, Testing  | Sun, Jul 6                    | Fri, Jul 11                     | no
 Uma Shankar         | Intel              | TBD                      | Remote                        | Remote                          | N/A
