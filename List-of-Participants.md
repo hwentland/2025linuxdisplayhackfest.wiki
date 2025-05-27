@@ -28,3 +28,4 @@ Martin Stransky     | Red Hat            | Firefox/Wayland          | Remote    
 Jonas Ådahl         | Red Hat            | TBD                      | Remote                        | Remote                          | N/A
 Robert Mader        | Collabora          | HDR, Testing, dmabuf     | Remote                        | Remote                          | N/A
 Derek Foreman       | Collabora          | HDR, VRR, Wayland        | Remote                        | Remote                          | N/A
+Janne Grunau        | none (Asahi)       | HDR, VRR                 | Remote                        | Remote                          | N/A
