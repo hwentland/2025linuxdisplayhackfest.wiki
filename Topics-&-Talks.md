@@ -28,6 +28,9 @@ Please add topics of interest for the Hackfest
 ## Backlight
 - how can we associate backlights with a connector (sean)
 - nits based brightness API
+- review of KMS backlight proposals (swick)
+- DDC/CI backlight control + KMS
+- blockers?
 
 ## DP Aux 
 - introduce dp-aux transactions to serialize traffic on the aux channels (ie: fw update interfering with link training) (sean)
@@ -77,3 +80,12 @@ Might be nice to hear people's stories:
 
 - Multi-GPU and DMA-BUF: kernel APIs and Wayland protocol (Simon)  
   Ref https://lore.kernel.org/dri-devel/20241013133431.1356874-1-contact@emersion.fr/
+
+# Vulkan
+
+- Overview of how Vulkan supports HDR (swick)
+- Issues:
+  * Lack of feedback about the actual presentation engine
+  * Disagreement on reference white handling
+  * HDR Metdata bound to absolute nits
+ 
