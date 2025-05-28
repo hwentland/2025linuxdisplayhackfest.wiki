@@ -30,6 +30,7 @@ Please add topics of interest for the Hackfest
 - nits based brightness API
 - review of KMS backlight proposals (swick)
 - DDC/CI backlight control + KMS
+- sysfs backlights and HDR mode behavior
 - blockers?
 
 ## DP Aux 
