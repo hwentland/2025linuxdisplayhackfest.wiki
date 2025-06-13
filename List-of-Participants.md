@@ -30,3 +30,4 @@ Jonas Ådahl         | Red Hat            | TBD                      | Remote   
 Robert Mader        | Collabora          | HDR, Testing, dmabuf     | Remote                        | Remote                          | N/A
 Derek Foreman       | Collabora          | HDR, VRR, Wayland        | Remote                        | Remote                          | N/A
 Janne Grunau        | none (Asahi)       | HDR, VRR                 | Remote                        | Remote                          | N/A
+Jakob Petsovits     | none (KDE)         | KMS, Backlight, Wayland  | Local (in-person) Jul 8 only  | Local (in-person) Jul 8 only    | no
