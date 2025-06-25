@@ -5,9 +5,10 @@ Name                | Affiliation        | Topics of interest       | Arrival Da
 Harry Wentland      | AMD                | TBD                      | Local (in-person)             | Local (in-person)               | N/A
 Leo Li              | AMD                | TBD                      | Local (in-person)             | Local (in-person)               | N/A
 Alex Hung           | AMD                | TBD                      | TBD (in-person)               | TBD (in-person)                 | N/A
+Mario Limonciello   | AMD                | Brightness, Power savings| In Person all week            | In Person all week              | N/A
 Simon Ser           | _None_             | TBD                      | Remote                        | Remote                          | N/A
 Uday Kiran          | AMD                | TBD                      | Remote                        | Remote                          | N/A
-Sebastian Wick      | Red Hat            | TBD                      | Sun, Jul 6                    | Sat, Jul 12                    | N/A
+Sebastian Wick      | Red Hat            | TBD                      | Sun, Jul 6                    | Sat, Jul 12                     | N/A
 Victoria Brekenfeld | System76           | TBD                      | Mon, Jul 7                    | Fri, Jul 11                     | N/A
 Melissa Wen         | Igalia             | Color/HDR, VRR, Testing  | Sun, Jul 6                    | Fri, Jul 11                     | no
 Uma Shankar         | Intel              | TBD                      | Remote                        | Remote                          | N/A
