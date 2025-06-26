@@ -49,6 +49,12 @@ Ref:
 - https://github.com/ValveSoftware/gamescope/blob/67fcb3aebae0ae1eb2d1cff60f29e6d9fe1d128f/src/Backends/DRMBackend.cpp#L2897
 - https://gitlab.freedesktop.org/emersion/libliftoff/-/merge_requests/85
 
+## Slow Atomic Check
+
+Atomic Checks can take a long time. That can be problematic for compositors. Can we do anything to improve it?
+
+https://gitlab.freedesktop.org/drm/amd/-/issues/4358
+
 # Color management and HDR
 
 ## Experiences?
