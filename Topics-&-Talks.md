@@ -78,6 +78,7 @@ Might be nice to hear people's stories:
 - YUV formats (Harry)
 - Post-blend support (Harry)
 - How to handle drivers with diverse color ops? (Harry)
+- Enablement of multi-segmented(PWL) LUTs (Uma)
 
 # Testing
 
