@@ -34,3 +34,4 @@ Derek Foreman       | Collabora          | HDR, VRR, Wayland        | Remote    
 Janne Grunau        | none (Asahi)       | HDR, VRR                 | Remote                        | Remote                          | N/A
 Jakob Petsovits     | none (KDE)         | KMS, Backlight, Wayland  | Local (in-person) Jul 8 only  | Local (in-person) Jul 8 only    | no
 Manasi Navare       | Google.            | Commit failure, VRR      | Remote                        | Remote                          | N/A
+Leandro Ribeiro     | Collabora          | KMS, HDR, Wayland        | Remote                        | Remote                          | N/A
