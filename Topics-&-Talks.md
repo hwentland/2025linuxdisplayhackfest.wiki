@@ -10,6 +10,7 @@ Please add topics of interest for the Hackfest
 
 ### VRR for general desktop
 - Can VRR be used to lower refresh rate for additional battery life for general desktop use (web browsing, document editing)? (Leo)
+- Media Playback with VRR - How to match rendering rate with varying frame time (judder) - Uma Shankar
 
 ## Better Commit Failure Feedback
 - Continuation of [discussions in the Display/KMS Meeting at XDC 2024](https://melissawen.github.io/blog/2024/11/19/summary-display-kms-meeting-xdc2024#towards-better-commit-failure-feedback)
