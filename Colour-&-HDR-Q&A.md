@@ -33,4 +33,4 @@
 - Where does AMD (and others) get their requirements for new display
   controller hardware designs? Anything exciting coming?
 
-- Is FreeSync HDR support something we can get on Linux?
+- What exactly does SBTM entail? How different is FreeSync HDR from it? What do we need to do for it / how soon can we get the latter on Linux?
