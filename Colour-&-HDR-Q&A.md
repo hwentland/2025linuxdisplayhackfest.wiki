@@ -17,6 +17,8 @@
   don't waste signal code space for values that are out of capability.
   Is such a thing coming?
 
+- What makes a tone mapping algorithm a good one?
+
 - We see much attention to dynamic range, that is, luminance (tone)
   mapping. Why does the chrominance dimension seem neglected?
 
