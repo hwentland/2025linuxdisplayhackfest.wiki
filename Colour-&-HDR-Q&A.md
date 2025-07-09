@@ -32,3 +32,5 @@
 
 - Where does AMD (and others) get their requirements for new display
   controller hardware designs? Anything exciting coming?
+
+- Is FreeSync HDR support something we can get on Linux?
