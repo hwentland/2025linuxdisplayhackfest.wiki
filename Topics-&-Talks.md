@@ -89,7 +89,8 @@ Might be nice to hear people's stories:
 # Wayland
 
 - Multi-GPU and DMA-BUF: kernel APIs and Wayland protocol (Simon)  
-  Ref https://lore.kernel.org/dri-devel/20241013133431.1356874-1-contact@emersion.fr/
+  - https://lore.kernel.org/dri-devel/20241013133431.1356874-1-contact@emersion.fr/
+  - https://lore.kernel.org/dri-devel/478dfd0d-e280-43f6-8b9e-19b58efd0349@mailbox.org/
 
 # Vulkan
 
